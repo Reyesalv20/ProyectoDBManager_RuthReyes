@@ -1,0 +1,16 @@
+[
+  {
+    "id": "49cc79f5-a998-4271-9c7b-96fdbe884849",
+    "host": "127.0.0.1",
+    "port": 3050,
+    "path": "/firebird/data/mydb.fdb",
+    "user": "SYSDBA"
+  },
+  {
+    "id": "66519b28-1fc8-45fc-9503-7ad9a78b0c56",
+    "host": "127.0.0.1",
+    "port": 3050,
+    "path": "/firebird/data/otra_bd.fdb",
+    "user": "SYSDBA"
+  }
+]

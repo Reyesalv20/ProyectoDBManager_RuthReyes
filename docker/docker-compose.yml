@@ -1,0 +1,13 @@
+services:
+  firebird:
+    image: jacobalberty/firebird:4.0
+    platform: linux/amd64
+    container_name: firebird_local
+    ports:
+      - "3050:3050"
+    environment:
+      ISC_PASSWORD: masterkey
+      FIREBIRD_CHARSET: UTF8
+    volumes:
+      - "/Users/ruthreyes/Documents/2025/3 TRIMESTRE/TEORIA DE DATOS 2/Proyecto_DBManager/db:/firebird/data"
+    restart: unless-stopped

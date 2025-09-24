@@ -1,0 +1,149 @@
+-- Elementos no migrados automáticamente a PostgreSQL
+-- Revísalos y adapta al dialecto de PG (PL/pgSQL, roles/privilegios, etc.)
+
+-- PROCEDURE TRANSITIONS
+
+
+
+-- FUNCTION DATABASE_VERSION
+
+
+
+-- TRIGGER RDB$TRIGGER_1
+
+
+
+-- TRIGGER RDB$TRIGGER_8
+
+
+
+-- TRIGGER RDB$TRIGGER_9
+
+
+
+-- TRIGGER RDB$TRIGGER_2
+
+
+
+-- TRIGGER RDB$TRIGGER_3
+
+
+
+-- TRIGGER RDB$TRIGGER_26
+
+
+
+-- TRIGGER RDB$TRIGGER_25
+
+
+
+-- TRIGGER RDB$TRIGGER_10
+
+
+
+-- TRIGGER RDB$TRIGGER_11
+
+
+
+-- TRIGGER RDB$TRIGGER_12
+
+
+
+-- TRIGGER RDB$TRIGGER_13
+
+
+
+-- TRIGGER RDB$TRIGGER_14
+
+
+
+-- TRIGGER RDB$TRIGGER_15
+
+
+
+-- TRIGGER RDB$TRIGGER_16
+
+
+
+-- TRIGGER RDB$TRIGGER_17
+
+
+
+-- TRIGGER RDB$TRIGGER_18
+
+
+
+-- TRIGGER RDB$TRIGGER_19
+
+
+
+-- TRIGGER RDB$TRIGGER_20
+
+
+
+-- TRIGGER RDB$TRIGGER_21
+
+
+
+-- TRIGGER RDB$TRIGGER_22
+
+
+
+-- TRIGGER RDB$TRIGGER_23
+
+
+
+-- TRIGGER RDB$TRIGGER_24
+
+
+
+-- TRIGGER RDB$TRIGGER_27
+
+
+
+-- TRIGGER RDB$TRIGGER_31
+
+
+
+-- TRIGGER RDB$TRIGGER_32
+
+
+
+-- TRIGGER RDB$TRIGGER_33
+
+
+
+-- TRIGGER RDB$TRIGGER_34
+
+
+
+-- TRIGGER RDB$TRIGGER_35
+
+
+
+-- TRIGGER RDB$TRIGGER_36
+
+
+
+-- TRIGGER CHECK_1
+CHECK (total >= 0)
+
+
+-- TRIGGER CHECK_2
+CHECK (total >= 0)
+
+
+-- PACKAGE RDB$TIME_ZONE_UTIL HEADER
+
+-- PACKAGE RDB$TIME_ZONE_UTIL BODY
+
+
+
+-- ROLE RDB$ADMIN (crear como rol en PG si aplica)
+CREATE ROLE rdb$admin;
+
+
+-- USER PUBLIC (crear en PG con contraseña y privilegios equivalentes)
+
+
+-- USER SYSDBA (crear en PG con contraseña y privilegios equivalentes)
